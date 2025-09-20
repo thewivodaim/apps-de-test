@@ -1,0 +1,49 @@
+body {
+    font-family: sans-serif;
+    background-color: #f0f0f0;
+    color: #333;
+    line-height: 1.6;
+}
+
+h1 {
+    text-align: center;
+    color: #005A9C;
+    margin-bottom: 40px;
+}
+
+#emotions-container {
+    width: 80%;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+#emotions-container ul {
+    list-style-type: none;
+    padding-left: 20px;
+}
+
+#emotions-container li {
+    margin: 10px 0;
+}
+
+#emotions-container span {
+    padding: 8px 12px;
+    border-radius: 5px;
+    color: white;
+    display: inline-block;
+    font-weight: bold;
+    text-shadow: 1px 1px 1px rgba(0,0,0,0.2);
+}
+
+/* Adding some indentation aesthetics */
+#emotions-container ul ul {
+    border-left: 2px solid #ddd;
+    margin-top: 10px;
+}
+
+#emotions-container ul ul li {
+    padding-left: 10px;
+}

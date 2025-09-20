@@ -1,0 +1,282 @@
+[
+  {
+    "name": "Joie",
+    "color": "#2E8B57",
+    "children": [
+      {
+        "name": "Intime",
+        "children": [
+          {"name": "Paisible"}
+        ]
+      },
+      {
+        "name": "Optimiste",
+        "children": [
+          {"name": "Aimant"},
+          {"name": "Sensible"}
+        ]
+      },
+      {
+        "name": "Puissant",
+        "children": [
+          {"name": "Confiant"},
+          {"name": "Libéré"}
+        ]
+      },
+      {
+        "name": "Accepté",
+        "children": [
+          {"name": "Important"},
+          {"name": "Respecté"}
+        ]
+      },
+      {
+        "name": "Fier",
+        "children": [
+          {"name": "Accompli"},
+          {"name": "Courageux"}
+        ]
+      },
+      {
+        "name": "Intéressé",
+        "children": [
+          {"name": "Curieux"},
+          {"name": "Amusé"}
+        ]
+      },
+      {
+        "name": "Heureux",
+        "children": [
+          {"name": "Extasié"},
+          {"name": "Énergique"}
+        ]
+      },
+      {
+        "name": "Excité",
+        "children": [
+          {"name": "Avide"},
+          {"name": "Inspiré"},
+          {"name": "Ouvert"},
+          {"name": "Espiègle"}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Surprise",
+    "color": "#00FFFF",
+    "children": [
+      {
+        "name": "Étonné",
+        "children": [
+          {"name": "Abasourdi"},
+          {"name": "Perplexe"}
+        ]
+      },
+      {
+        "name": "Surpris",
+        "children": [
+          {"name": "Désillusionné"},
+          {"name": "Consterné"}
+        ]
+      },
+      {
+        "name": "Confus",
+        "children": [
+          {"name": "Choqué"}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Peur",
+    "color": "#0000FF",
+    "children": [
+      {
+        "name": "Apeuré",
+        "children": [
+          {"name": "Terrifié"},
+          {"name": "Craintif"}
+        ]
+      },
+      {
+        "name": "Anxieux",
+        "children": [
+          {"name": "Accablé"},
+          {"name": "Préoccupé"}
+        ]
+      },
+      {
+        "name": "Insécure",
+        "children": [
+          {"name": "Incapable"},
+          {"name": "Inférieur"},
+          {"name": "Sans valeur"}
+        ]
+      },
+      {
+        "name": "Rejeté",
+        "children": [
+          {"name": "Insignifiant"},
+          {"name": "Inadéquat"},
+          {"name": "Exclus"}
+        ]
+      },
+      {
+        "name": "Docile",
+        "children": [
+          {"name": "Non respecté"},
+          {"name": "Ridiculisé"}
+        ]
+      },
+      {
+        "name": "Humilié",
+        "children": [
+          {"name": "Embarrassé"}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Colère",
+    "color": "#FF0000",
+    "children": [
+      {
+        "name": "Blessé",
+        "children": [
+          {"name": "Dévasté"},
+          {"name": "Insécurise"}
+        ]
+      },
+      {
+        "name": "Menacé",
+        "children": [
+          {"name": "Jaloux"},
+          {"name": "Aimer"}
+        ]
+      },
+      {
+        "name": "Haineux",
+        "children": [
+          {"name": "Défiant"},
+          {"name": "Enragé"}
+        ]
+      },
+      {
+        "name": "En colère",
+        "children": [
+          {"name": "Furieux"},
+          {"name": "Provocateur"}
+        ]
+      },
+      {
+        "name": "Agressif",
+        "children": [
+          {"name": "Hostile"},
+          {"name": "Mécontent"}
+        ]
+      },
+      {
+        "name": "Frustré",
+        "children": [
+          {"name": "Irrité"},
+          {"name": "Retiré"}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Dégoût",
+    "color": "#FFA500",
+    "children": [
+      {
+        "name": "Distant",
+        "children": [
+          {"name": "Suspect"},
+          {"name": "Sarcastique"}
+        ]
+      },
+      {
+        "name": "Critique",
+        "children": [
+          {"name": "Jugé"},
+          {"name": "Répugnant"}
+        ]
+      },
+      {
+        "name": "Réprobation",
+        "children": [
+          {"name": "Aversion"},
+          {"name": "Révolté"}
+        ]
+      },
+      {
+        "name": "Déception",
+        "children": [
+          {"name": "Dégoût"}
+        ]
+      },
+      {
+        "name": "Terrible",
+        "children": [
+          {"name": "Détestable"}
+        ]
+      },
+      {
+        "name": "Évitement",
+        "children": [
+          {"name": "Aversion"},
+          {"name": "Hésitant"}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Tristesse",
+    "color": "#9ACD32",
+    "children": [
+      {
+        "name": "Culpabilité",
+        "children": [
+          {"name": "Fautif"},
+          {"name": "Honteux"}
+        ]
+      },
+      {
+        "name": "Abandon",
+        "children": [
+          {"name": "Ignoré"},
+          {"name": "Replié"}
+        ]
+      },
+      {
+        "name": "Désespoir",
+        "children": [
+          {"name": "Impuissant"},
+          {"name": "Vulnérable"}
+        ]
+      },
+      {
+        "name": "Dépression",
+        "children": [
+          {"name": "Minable"},
+          {"name": "Vide"}
+        ]
+      },
+      {
+        "name": "Solitude",
+        "children": [
+          {"name": "Abandonné"},
+          {"name": "Isolé"}
+        ]
+      },
+      {
+        "name": "Ennui",
+        "children": [
+          {"name": "Amorphe"},
+          {"name": "Indifférent"}
+        ]
+      }
+    ]
+  }
+]
